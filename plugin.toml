@@ -1,0 +1,7 @@
+min_maki_version = "0.7.0"
+providers = ["nvidia"]
+
+[permissions]
+net = true
+env = true
+net_hosts = ["integrate.api.nvidia.com"]
