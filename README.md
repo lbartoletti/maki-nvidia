@@ -3,6 +3,10 @@
 Use NVIDIA NIM in [maki](https://github.com/tontinton/maki) through an
 OpenAI-compatible plugin provider.
 
+The plugin structure is based on
+[maki-claude](https://github.com/bzzimmy/maki-claude) and
+[maki-antigravity](https://github.com/bzzimmy/maki-antigravity).
+
 ## Requirements
 
 - maki 0.7.0 or newer
@@ -14,7 +18,7 @@ Add the package to `~/.config/maki/init.lua`:
 
 ```lua
 maki.pack.add({
-  { src = "https://github.com/bzzimmy/maki-nvidia", version = "main" },
+  { src = "https://github.com/lbartoletti/maki-nvidia", version = "main" },
 })
 ```
 
@@ -45,7 +49,7 @@ Set the level with `/thinking`.
 ## Development
 
 ```sh
-git clone https://github.com/bzzimmy/maki-nvidia.git
+git clone https://github.com/lbartoletti/maki-nvidia.git
 cd maki-nvidia
 just check
 just lint
